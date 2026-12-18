@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KAVOKÓ — Logística e Gestão Aduaneira. Coordenação logística, gestão documental e apoio ao comércio externo a partir da Beira, Moçambique.">
+  <meta name="theme-color" content="#102b46">
+  <title>KAVOKÓ | Logística e Gestão Aduaneira</title>
+  <style>
+    :root{--navy:#102b46;--navy2:#173b5d;--gold:#d6aa35;--ink:#1b2a38;--muted:#647487;--pale:#f4f6f8;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #07182730}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px;min-width:230px}.brand-logo{width:190px;max-height:58px;object-fit:contain;object-position:left center;background:white;border-radius:3px;padding:3px}.brand-mark{font-size:38px;font-weight:900;color:var(--gold);border-right:2px solid var(--gold);padding-right:12px}
+    .brand small{display:block;font-size:10px;letter-spacing:2px;color:#d7e0e8}
+    nav{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:700}nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;padding:12px 18px;border-radius:4px}
+    .hero{background:linear-gradient(110deg,#0c243b 0%,#173b5d 62%,#214b6b 100%);color:white;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:38px;padding:86px 0}
+    .eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(36px,5vw,60px);line-height:1.08;margin:15px 0 20px;letter-spacing:-1.5px}
+    .hero p{font-size:18px;color:#dce5ed;max-width:600px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn-outline{border:1px solid #ffffff80;color:white;padding:11px 18px;border-radius:4px;font-weight:700}
+    .hero-visual{min-height:340px;border-radius:8px;background:linear-gradient(0deg,#0b2139a8,#0b213900),url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:0 20px 55px #06152270;position:relative}
+    .visual-tag{position:absolute;bottom:22px;left:22px;background:#102b46e8;border-left:4px solid var(--gold);padding:15px 18px;max-width:260px}
+    .visual-tag strong{display:block;font-size:17px}.visual-tag span{font-size:12px;color:#d5e0e8}
+    section{padding:76px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 38px}.section-head h2{font-size:34px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted)}
+    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.service{padding:25px 22px;border:1px solid #e3e8ed;border-radius:7px;background:white;box-shadow:0 8px 22px #122c4409}.service .num{color:var(--gold);font-size:13px;font-weight:900;letter-spacing:1px}.service h3{color:var(--navy);font-size:18px;line-height:1.25}.service p{color:var(--muted);font-size:14px}
+    .about{background:var(--pale)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about h2{font-size:34px;color:var(--navy);line-height:1.2}.about p{color:#526274}.promise{background:white;border-left:4px solid var(--gold);padding:22px 24px;margin-top:24px;color:var(--navy);font-weight:800;font-size:20px}
+    .markets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.market{background:var(--navy);color:white;padding:25px;border-radius:6px}.market strong{font-size:20px}.market p{font-size:14px;color:#d1dce6;margin-bottom:0}
+    .steps{background:var(--pale)}.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{background:white;padding:22px;border-radius:6px}.step b{color:var(--gold);font-size:13px}.step h3{color:var(--navy);font-size:17px;margin:8px 0}
+    .contact{background:var(--navy);color:white}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}.contact h2{font-size:34px;line-height:1.2}.contact p{color:#d2dde7}.contact-card{background:white;color:var(--ink);padding:28px;border-radius:7px}.contact-line{padding:13px 0;border-bottom:1px solid #e8edf1}.contact-line:last-child{border:0}.contact-line small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px}.contact-line strong{color:var(--navy)}.email-list{display:grid;gap:10px;margin-top:18px}.email-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;background:#f4f7fa;border:1px solid #e6edf2;border-radius:5px}.email-item span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#718195;font-weight:800}.email-item a{color:#173b5d;font-weight:700;font-size:14px;overflow-wrap:anywhere}.email-item a:hover{color:#a77c16;text-decoration:underline}.brand-mark{display:grid;place-items:center;width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;font-size:28px;line-height:1;color:var(--gold);font-weight:900}.brand{gap:10px}.brand small{font-size:10px;letter-spacing:1.5px}.contact-card h3{font-size:22px}@media(max-width:620px){.email-item{align-items:flex-start;flex-direction:column}}
+    form{display:grid;gap:12px}input,select,textarea{width:100%;padding:13px;border:1px solid #d8e0e7;border-radius:4px;font:inherit}textarea{min-height:105px;resize:vertical}form button{border:0;cursor:pointer;font:inherit}
+    footer{background:#091d30;color:#b9c7d3;padding:25px 0;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .note{font-size:11px;color:#9aabba;margin-top:18px}
+    @media(max-width:850px){nav{gap:12px;font-size:12px}.services{grid-template-columns:repeat(2,1fr)}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:60px 0}.hero-visual{min-height:260px}.step-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.nav{align-items:flex-start;flex-direction:column}.brand-logo{width:165px}nav{width:100%;overflow:auto;padding-bottom:5px;white-space:nowrap}.nav-cta{display:none}.services,.markets,.step-grid{grid-template-columns:1fr}.section-head h2,.about h2,.contact h2{font-size:28px}section{padding:55px 0}.hero p{font-size:16px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio"><span class="brand-mark">K</span><span><strong style="display:block;font-size:21px;letter-spacing:2px;color:#fff">KAVOKÓ</strong><small>LOGÍSTICA E GESTÃO ADUANEIRA</small></span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#mercados">Mercados</a><a href="#contactos">Contactos</a>
+    </nav>
+    <a class="nav-cta" href="#cotacao">Pedir cotação</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">KAVOKÓ · Moçambique</div>
+        <h1>Ligamos mercados.<br>Movimentamos negócios.</h1>
+        <p>Coordenação logística, gestão documental e apoio ao comércio externo, com acompanhamento próximo e comunicação clara em cada etapa.</p>
+        <div class="hero-actions"><a class="btn" href="#cotacao">Solicitar uma cotação</a><a class="btn-outline" href="#servicos">Conhecer os serviços</a></div>
+      </div>
+      <div class="hero-visual"><div class="visual-tag"><strong>A sua carga não é apenas transportada; é acompanhada.</strong><span>Confiança · Transparência · Coordenação</span></div></div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="container about-grid">
+      <div>
+        <div class="eyebrow">Quem somos</div>
+        <h2>Um parceiro para simplificar operações logísticas.</h2>
+        <p>A KAVOKÓ – Logística e Gestão Aduaneira nasce com o propósito de facilitar a movimentação de mercadorias e os processos de comércio externo, através de coordenação logística, rigor documental e acompanhamento responsável.</p>
+        <p>A partir da Beira, pretende servir importadores, exportadores, distribuidores, indústria, construção e pequenas e médias empresas.</p>
+      </div>
+      <div>
+        <div class="promise">“Puxamos negócios. Ligamos mercados. Entregamos resultados.”</div>
+        <p><strong>Missão:</strong> Facilitar a movimentação de mercadorias e os processos de comércio externo.</p>
+        <p><strong>Valores:</strong> Integridade, compromisso, segurança, transparência, colaboração, eficiência e respeito pelo cliente.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">O que fazemos</div><h2>Soluções para cada etapa da operação</h2><p>Um ponto de contacto para planear, coordenar e acompanhar os serviços logísticos, com informação clara sobre responsabilidades e custos.</p></div>
+      <div class="services">
+        <article class="service"><div class="num">01 / LOGÍSTICA</div><h3>Coordenação logística</h3><p>Planeamento de rotas, seleção de prestadores, acompanhamento e actualizações ao cliente.</p></article>
+        <article class="service"><div class="num">02 / DOCUMENTAÇÃO</div><h3>Gestão documental</h3><p>Organização e verificação de documentos comerciais através de checklists e acompanhamento.</p></article>
+        <article class="service"><div class="num">03 / COMÉRCIO EXTERNO</div><h3>Assessoria de comércio externo</h3><p>Orientação sobre etapas, documentos e requisitos de importação e exportação.</p></article>
+        <article class="service"><div class="num">04 / CARGAS</div><h3>Agenciamento de cargas</h3><p>Pedido de cotações e coordenação de transporte marítimo, aéreo ou rodoviário através de parceiros.</p></article>
+        <article class="service"><div class="num">05 / ADUANEIRO</div><h3>Apoio ao despacho aduaneiro</h3><p>Coordenação com profissionais habilitados, conforme os requisitos legais aplicáveis.</p></article>
+        <article class="service"><div class="num">06 / TRANSPORTE</div><h3>Transporte rodoviário</h3><p>Coordenação de transporte com operadores parceiros devidamente licenciados e segurados.</p></article>
+        <article class="service"><div class="num">07 / DISTRIBUIÇÃO</div><h3>Armazenagem e distribuição</h3><p>Articulação com armazéns e operadores qualificados, de acordo com as necessidades da carga.</p></article>
+        <article class="service"><div class="num">08 / CONSULTORIA</div><h3>Consultoria e formação</h3><p>Apoio a processos internos de importação, exportação, conformidade e custos logísticos.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="mercados">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Presença e alcance</div><h2>Uma base, várias ligações</h2><p>Com sede prevista na cidade da Beira, a KAVOKÓ pretende consolidar o corredor central e desenvolver ligações com outros mercados.</p></div>
+      <div class="markets">
+        <div class="market"><strong>Beira</strong><p>Base de operações e ligação ao corredor central, centro do país e mercados do interior.</p></div>
+        <div class="market"><strong>Maputo</strong><p>Ligação ao sul de Moçambique e oportunidades de coordenação com parceiros.</p></div>
+        <div class="market"><strong>Nacala</strong><p>Ligação ao norte do país e a mercados do hinterland, através de parceiros.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Como trabalhamos</div><h2>Acompanhamento do pedido à entrega</h2></div>
+      <div class="step-grid">
+        <div class="step"><b>ETAPA 01</b><h3>Pedido</h3><p>Recolhemos origem, destino, tipo de mercadoria e necessidades.</p></div>
+        <div class="step"><b>ETAPA 02</b><h3>Análise e cotação</h3><p>Analisamos requisitos e apresentamos uma proposta discriminada.</p></div>
+        <div class="step"><b>ETAPA 03</b><h3>Coordenação</h3><p>Articulamos os serviços e acompanhamos os marcos da operação.</p></div>
+        <div class="step"><b>ETAPA 04</b><h3>Entrega e fecho</h3><p>Confirmamos a entrega, organizamos comprovativos e fechamos o processo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contactos">
+    <div class="container contact-grid">
+      <div>
+        <div class="eyebrow">Fale connosco</div><h2>Vamos conversar sobre a sua próxima operação?</h2>
+        <p>Entre em contacto com a KAVOKÓ para solicitar informações ou iniciar um pedido de cotação.</p>
+        <p><strong>Telefone / WhatsApp:</strong><br><a href="https://wa.me/258867428142" style="color:#fff;text-decoration:underline">+258 867 428 142</a></p>
+        <p><strong>Localização:</strong><br>Beira, Moçambique.</p>
+        <div class="email-list" aria-label="Endereços de email da KAVOKÓ">
+          <div class="email-item"><div><span>Geral</span><a href="mailto:info@kavoko.co.mz">info@kavoko.co.mz</a></div></div>
+          <div class="email-item"><div><span>Direção</span><a href="mailto:direcao@kavoko.co.mz">direcao@kavoko.co.mz</a></div></div>
+          <div class="email-item"><div><span>Comercial</span><a href="mailto:comercial@kavoko.co.mz">comercial@kavoko.co.mz</a></div></div>
+          <div class="email-item"><div><span>Operações</span><a href="mailto:operacoes@kavoko.co.mz">operacoes@kavoko.co.mz</a></div></div>
+        </div>
+        <p class="note">O atendimento e a execução de cada serviço estão sujeitos à confirmação de disponibilidade, condições comerciais e requisitos legais aplicáveis.</p>
+      </div>
+      <div class="contact-card" id="cotacao">
+        <h3 style="margin-top:0;color:#102b46">Solicitar uma cotação</h3>
+        <form id="quoteForm">
+          <input id="name" required placeholder="Nome ou empresa">
+          <input id="phone" placeholder="Seu telefone (opcional)">
+          <select id="service" required><option value="">Seleccione o serviço</option><option>Coordenação logística</option><option>Gestão documental</option><option>Assessoria de comércio externo</option><option>Agenciamento de cargas</option><option>Apoio ao despacho aduaneiro</option><option>Transporte rodoviário</option><option>Armazenagem e distribuição</option><option>Consultoria e formação</option><option>Outro assunto</option></select>
+          <input id="route" placeholder="Origem e destino da carga (se aplicável)">
+          <textarea id="details" placeholder="Descreva brevemente a sua necessidade"></textarea>
+          <button class="btn" type="submit">Enviar pedido pelo WhatsApp</button>
+        </form>
+        <p style="font-size:11px;color:#647487;margin-bottom:0">O formulário abre o WhatsApp com a mensagem preparada. O envio só acontece depois de confirmar no WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container footer-row"><span>© <span id="year"></span> KAVOKÓ – Logística e Gestão Aduaneira.</span><span>Beira, Moçambique · Puxamos negócios. Ligamos mercados.</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const phone=document.getElementById('phone').value.trim();
+    const service=document.getElementById('service').value;
+    const route=document.getElementById('route').value.trim();
+    const details=document.getElementById('details').value.trim();
+    const msg=`Pedido de cotação — KAVOKÓ%0A Nome/Empresa: ${encodeURIComponent(name)}%0A Telefone: ${encodeURIComponent(phone||'Não indicado')}%0A Serviço: ${encodeURIComponent(service)}%0A Origem/Destino: ${encodeURIComponent(route||'Não indicado')}%0A Detalhes: ${encodeURIComponent(details||'Não indicado')}`;
+    window.open('https://wa.me/258867428142?text='+msg,'_blank','noopener');
+  });
+</script>
+</body>
+</html>
